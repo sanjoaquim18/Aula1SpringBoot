@@ -1,37 +1,61 @@
-# API de Jogos
+API de Jogos
 
 Uma API REST simples desenvolvida em Spring Boot para fornecer dados sobre jogos, criada como projeto acadêmico.
 
-## 🚀 Como executar o projeto
+🚀 Como executar o projeto
 
-Você pode executar o projeto rodando a classe principal `Aula1SpringBootApplication` diretamente na sua IDE (IntelliJ), ou utilizando o Maven Wrapper pelo terminal na raiz do projeto:
+Você pode executar o projeto rodando a classe principal Aula1SpringBootApplication diretamente na sua IDE (IntelliJ), ou utilizando o Maven Wrapper pelo terminal na raiz do projeto:
 
-```bash
 ./mvnw spring-boot:run
 
-Ps: Se estiver no Windows usando o CMD/PowerShell, o comando é .\mvnw.cmd spring-boot:run)
-Ps: A aplicação foi configurada para rodar na porta 8081. Portanto, a base da URL será http://localhost:8081.
 
-## 🛣️Rotas da API
-A aplicação expõe três endpoints (rotas) principais:
+Windows (CMD/PowerShell):
+
+.\mvnw.cmd spring-boot:run
+
+
+A aplicação foi configurada para rodar na porta 8081. Portanto, a base da URL será:
+
+http://localhost:8081
+
+🛣️ Rotas da API
+
+A aplicação expõe três endpoints principais:
 
 GET /boas-vindas
 
-Devolve: Um texto em String apresentando a API ("API de Jogos do Sandro — no ar!").
+Retorna uma mensagem em formato String apresentando a API:
+
+API de Jogos do Sandro — no ar!
 
 GET /jogos-destaque
 
-Devolve: Um objeto no formato JSON contendo os dados de um jogo específico (campos: nome, faixaEtaria e genero).
+Retorna um objeto no formato JSON contendo os dados de um jogo específico, com os seguintes campos:
+
+nome
+faixaEtaria
+genero
 
 GET /lista-jogos
 
-Devolve: Uma lista (array JSON) contendo pelo menos 4 itens (jogos) cadastrados.
+Retorna uma lista em formato JSON contendo pelo menos 4 jogos cadastrados.
 
 📸 Prints de Funcionamento no Navegador
+
 Abaixo estão as evidências de cada rota respondendo com sucesso:
 
-1. Rota /boas-vindas:
+1. Rota /boas-vindas
 
-2. Rota /jogos-destaque:
+<img width="1356" height="587" alt="Screenshot 2026-08-25 153913" src="https://github.com/user-attachments/assets/346d9176-d2dd-4a25-8ad1-c52fde82c9f0" />
 
-3. Rota /lista-jogos:
+2. Rota /jogos-destaque
+
+<img width="1356" height="590" alt="Screenshot 2026-08-25 154201" src="https://github.com/user-attachments/assets/ee0149be-878a-43a3-8eba-0d5f7a3b7a81" />
+
+3. Rota /lista-jogos
+
+<img width="1356" height="587" alt="Screenshot 2026-08-25 154216" src="https://github.com/user-attachments/assets/47c5e2b3-ec99-4873-818c-b39711731b12" />
+
+🎯 Objetivo do Projeto
+
+O projeto tem como objetivo demonstrar a criação de uma API REST utilizando Spring Boot, apresentando conceitos básicos de criação de rotas, retorno de dados em formato JSON e disponibilização de informações através de requisições HTTP.
