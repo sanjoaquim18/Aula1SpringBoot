@@ -61,7 +61,9 @@ O projeto tem como objetivo demonstrar a criação de uma API REST utilizando Sp
 
 ## Respostas do Desafio
 1. Em nenhum lugar do seu projeto existe new jogosController(). Então quem criou esse objeto, e quando?
+
 Quem cria e gerencia a instância desse objeto é o próprio Spring, por meio de um mecanismo chamado Inversão de Controle (IoC). Isso acontece no momento em que iniciamos a aplicação. Ao usarmos a anotação @RestController em nossa classe, delegamos ao Spring a responsabilidade de instanciá-la e gerenciá-la (transformando-a no que chamamos de Bean). Portanto, não precisamos usar o new manualmente.
 
 2. Você não escreveu uma linha convertendo objeto em JSON. Como o Spring soube fazer isso sozinho?
+
 O Spring realiza essa conversão automaticamente por baixo dos panos graças a uma biblioteca chamada Jackson, que já vem incluída dentro da dependência Spring Web. Quando utilizamos a anotação @RestController, o Spring entende que as respostas dos nossos métodos (como objetos e listas) devem ser tratadas como dados puros. Assim, o Jackson intercepta o retorno Java e o serializa (traduz) para o formato JSON antes de enviar a resposta HTTP de volta ao cliente.
