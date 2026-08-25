@@ -2,7 +2,7 @@
 
 Uma API REST simples desenvolvida em Spring Boot para fornecer dados sobre jogos, criada como projeto acadêmico.
 
-#🚀 Como executar o projeto
+##🚀 Como executar o projeto
 
 Você pode executar o projeto rodando a classe principal Aula1SpringBootApplication diretamente na sua IDE (IntelliJ), ou utilizando o Maven Wrapper pelo terminal na raiz do projeto:
 
