@@ -12,7 +12,7 @@ Você pode executar o projeto rodando a classe principal `Aula1SpringBootApplica
 Ps: Se estiver no Windows usando o CMD/PowerShell, o comando é .\mvnw.cmd spring-boot:run)
 Ps: A aplicação foi configurada para rodar na porta 8081. Portanto, a base da URL será http://localhost:8081.
 
-# Rotas da API
+# 🛣️Rotas da API
 A aplicação expõe três endpoints (rotas) principais:
 
 GET /boas-vindas
