@@ -18,7 +18,7 @@ A aplicação foi configurada para rodar na porta 8081. Portanto, a base da URL 
 
 http://localhost:8081
 
-🛣️ Rotas da API
+###🛣️ Rotas da API
 
 A aplicação expõe três endpoints principais:
 
@@ -40,7 +40,7 @@ GET /lista-jogos
 
 Retorna uma lista em formato JSON contendo pelo menos 4 jogos cadastrados.
 
-📸 Prints de Funcionamento no Navegador
+####📸 Prints de Funcionamento no Navegador
 
 Abaixo estão as evidências de cada rota respondendo com sucesso:
 
