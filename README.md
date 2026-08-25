@@ -1,4 +1,4 @@
-API de Jogos
+# API de Jogos
 
 Uma API REST simples desenvolvida em Spring Boot para fornecer dados sobre jogos, criada como projeto acadêmico.
 
