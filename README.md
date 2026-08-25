@@ -31,7 +31,6 @@ API de Jogos do Sandro — no ar!
 ### GET /jogos-destaque
 
 Retorna um objeto no formato JSON contendo os dados de um jogo específico, com os seguintes campos:
-
 nome
 faixaEtaria
 genero
